@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Сводная страница CSS</title>
+<style>
+body {
+    font-family: "Times New Roman", Times, serif;
+    margin: 20px;
+}
+
+h1 {
+    font: bold 50px "Times New Roman";
+    text-align: right;
+    color: green;
+}
+
+h2 {
+    font: italic normal 40px Arial;
+    text-align: center;
+    width: 300px;
+    margin: 0 auto;
+    color: blue;
+}
+
+h3 {
+    font: bold 30px Arial;
+    color: red;
+    text-align: left;
+}
+
+p {
+    font: bold 30px/45px Arial;
+    text-align: justify;
+    width: 300px;
+    text-indent: 50px;
+    padding: 15px;
+}
+
+p.orange { color: orange; }
+p.red { color: red; }
+p.green { color: green; }
+p.blue { color: lightblue; }
+
+p.new { font-size: 30px; line-height: 45px; text-align: justify; padding: 15px; }
+
+a { text-decoration: none; }
+
+ul li { color: red; }
+ol li { color: green; }
+
+.block1 { color: red; }
+.block2 { color: green; }
+.block3 { color: lightblue; }
+
+span.xxx { font-size: 30px; }
+
+table {
+    width: 500px;
+    height: 300px;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+th {
+    text-align: left;
+    font-weight: normal;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+}
+
+td {
+    text-align: center;
+    font-weight: bold;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+}
+
+p.times { font-family: "Times New Roman", Times, serif; }
+p.arial { font-family: Arial, sans-serif; }
+p.georgia { font-family: Georgia, serif; }
+p.verdana { font-family: Verdana, sans-serif; }
+p.trebuchet { font-family: "Trebuchet MS", sans-serif; }
+p.impact { font-family: Impact, Charcoal, sans-serif; }
+p.arialblack { font-family: "Arial Black", Gadget, sans-serif; }
+p.comicsans { font-family: "Comic Sans MS", cursive, sans-serif; }
+p.courier { font-family: "Courier New", Courier, monospace; }
+
+</style>
+</head>
+<body>
+
+<h1>Главный заголовок страницы</h1>
+
+<h2>PHP и JavaScript</h2>
+<p class="red">
+    Языки программирования <b>PHP</b> и <b>JavaScript</b> позволяют сделать сайт динамичным, то есть реагирующим на действия пользователя. Например, можно сделать красивую выпадающую менюшку или слайдер.
+</p>
+
+<h2>Виды скриптов</h2>
+<p class="green">
+    Для этого пишутся скрипты (англ. <i>script</i> - "сценарий") - программы, позволяющие реагировать на действия пользователя. Скрипты бывают двух видов:
+</p>
+
+<ul>
+    <li class="red">
+        те, которые выполняются на сервере, а результат их выполнения приходит в браузер к пользователю уже в готовом виде. Это скрипты, написанные на языке <b>PHP</b>. На нем пишутся <b>CMS-ки</b> – системы управления контентом.
+    </li>
+    <li class="green">
+        те, которые выполняются прямо в браузере пользователя. Это скрипты, написанные на языке <b>JavaScript</b>. Они чаще всего используются для того, чтобы сделать страницу более удобной и красивой.
+    </li>
+</ul>
+
+<p class="new">
+    Это новый абзац с отступом между строками текста 15px. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec vel magna sit amet sapien tincidunt imperdiet.
+</p>
+
+<h2>Таблица сотрудников</h2>
+<table border="1">
+    <tr>
+        <th>Имя</th>
+        <th>Фамилия</th>
+        <th>Зарплата</th>
+    </tr>
+    <tr>
+        <td>Джон</td>
+        <td>Смит</td>
+        <td>200$</td>
+    </tr>
+    <tr>
+        <td>Ник</td>
+        <td>Майерс</td>
+        <td>300$</td>
+    </tr>
+    <tr>
+        <td>Алекс</td>
+        <td>Джонсон</td>
+        <td>400$</td>
+    </tr>
+</table>
+
+<h2>Продукты</h2>
+<table border="1">
+    <tr>
+        <th>Продукт</th>
+        <th>Цена</th>
+        <th>Количество</th>
+    </tr>
+    <tr>
+        <td>Яблоки</td>
+        <td>100</td>
+        <td>5 кг</td>
+    </tr>
+    <tr>
+        <td>Апельсины</td>
+        <td>200</td>
+        <td>6 кг</td>
+    </tr>
+    <tr>
+        <td>Бананы</td>
+        <td>300</td>
+        <td>7 кг</td>
+    </tr>
+</table>
+
+<h2>Ячейки для демонстрации</h2>
+<table border="1">
+    <tr>
+        <td>Ячейка 1</td>
+        <td>Ячейка 2</td>
+        <td>Ячейка 3</td>
+    </tr>
+    <tr>
+        <td>Ячейка 4</td>
+        <td>Ячейка 5</td>
+        <td>Ячейка 6</td>
+    </tr>
+    <tr>
+        <td>Ячейка 7</td>
+        <td>Ячейка 8</td>
+        <td>Ячейка 9</td>
+    </tr>
+</table>
+
+<p>Пример <span class="xxx">красного текста</span> внутри абзаца.</p>
+
+<div class="block1">
+    <p>Красный блок, абзац 1</p>
+    <p>Красный блок, абзац 2</p>
+</div>
+<div class="block2">
+    <p>Зеленый блок, абзац 1</p>
+    <p>Зеленый блок, абзац 2</p>
+</div>
+<div class="block3">
+    <p>Голубой блок, абзац 1</p>
+    <p>Голубой блок, абзац 2</p>
+</div>
+
+<p class="times">Шрифт Times New Roman</p>
+<p class="arial">Шрифт Arial</p>
+<p class="georgia">Шрифт Georgia</p>
+<p class="verdana">Шрифт Verdana</p>
+<p class="trebuchet">Шрифт Trebuchet MS</p>
+<p class="impact">Шрифт Impact</p>
+<p class="arialblack">Шрифт Arial Black</p>
+<p class="comicsans">Шрифт Comic Sans MS</p>
+<p class="courier">Шрифт Courier New</p>
+
+</body>
+</html>
